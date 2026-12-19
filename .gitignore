@@ -1,0 +1,37 @@
+# Data and training outputs
+/assets/*
+!/assets/afterimage.png
+!/assets/overview.png
+!/assets/overview-mobile.png
+!/assets/attention.png
+!/assets/icons/
+/checkpoints/
+/data/
+/datasets/
+/policy_records/
+/wandb/
+/runs/
+/logs/
+*.log
+*.safetensors
+*.pt
+*.pth
+
+# Python environments and tools
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.ipynb_checkpoints/
+.coverage
+htmlcov/
+.env
+.env.*
+.idea/
+.vscode/
+.DS_Store

@@ -1,0 +1,36 @@
+AfterImage: Object-Grounded Attention for Vision–Language–Action Policies
+
+AfterImage integrates Conditional Object-Region Attention into the OpenPI
+implementation distributed with DexJoCo. The source snapshot is based on
+https://github.com/brave-eai/dexjoco/tree/8d23b0fab23b17a58c4b55f3942e17013aaf8267/openpi
+and includes the OpenPI client. The upstream notice is reproduced below.
+See LICENSE for Apache-2.0, LICENSE_DEXJOCO.txt for the DexJoCo project
+notice, and LICENSE_GEMMA.txt for Gemma terms.
+
+Changes include action-query adaptation, region supervision, LIBERO
+training and input transforms, checkpoint metadata, cache and serving
+defaults, and a unified Python environment. This distribution omits the
+DexJoCo launchers, task presets, and normalization assets. It does not
+bundle datasets or trained weights.
+
+--- Upstream notice ---
+
+OpenPI π0.5 for DexJoCo
+
+This repository is derived from OpenPI, originally released under the
+Apache License, Version 2.0.
+
+DexJoCo-specific modifications include:
+
+- DexJoCo LeRobot data configs and normalization assets.
+- Single-arm and bimanual DexJoCo policy input/output adapters.
+- π0.5 action-dimension conversion utilities for 44-dimensional bimanual actions.
+- DexJoCo training, normalization, and tmux launch scripts.
+- Documentation and installation workflow for DexJoCo π0.5 training and serving.
+
+Files and examples unrelated to DexJoCo training may be omitted from this
+distribution.
+
+Gemma-based model components and checkpoints are subject to the Gemma Terms of
+Use. See LICENSE_GEMMA.txt. Users are responsible for obtaining and using
+checkpoints under the applicable model license terms.

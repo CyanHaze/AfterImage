@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you use AfterImage in your research, please cite our ICLR 2027 paper."
+type: software
+title: "AfterImage: Object-Grounded Attention for Vision–Language–Action Policies"
+authors:
+  - name: "AfterImage contributors"
+repository-code: "https://github.com/CyanHaze/AfterImage"
+url: "https://cyanhaze.github.io/projects/AfterImage/"
+license: Apache-2.0
+preferred-citation:
+  type: conference-paper
+  title: "AfterImage: Object-Grounded Attention for Vision–Language–Action Policies"
+  authors:
+    - family-names: Cheng
+      given-names: Kai
+    - family-names: Liao
+      given-names: Yiyi
+  conference:
+    name: "International Conference on Learning Representations (ICLR)"
+  year: 2027
+  url: "https://github.com/CyanHaze/AfterImage"
