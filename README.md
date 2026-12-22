@@ -14,9 +14,9 @@
 </p>
 
 <p align="center">
-  <a href="https://cyanhaze.github.io/projects/AfterImage/"><img src="assets/icons/website.svg" height="30" alt="Website"></a>
-  &nbsp;
-  <a href="#citation"><img src="assets/icons/bibtex.svg" height="30" alt="BibTeX"></a>
+  <a href="https://cyanhaze.github.io/projects/AfterImage/"><img src="assets/icons/website.svg" height="26" alt="Website"></a>&thinsp;
+  <a href="https://arxiv.org/abs/2612.34384" title="arXiv:2612.34384"><img src="assets/icons/arxiv.svg" height="26" alt="arXiv"></a>&thinsp;
+  <a href="#citation"><img src="assets/icons/bibtex.svg" height="26" alt="BibTeX"></a>
 </p>
 
 <p align="center">
